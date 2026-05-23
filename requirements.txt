@@ -1,0 +1,7 @@
+streamlit
+folium
+streamlit-folium
+ortools
+pandas
+numpy
+requests
